@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevPoint</title>
+  <link rel="stylesheet" href="style 1.css">
+</head>
+<body>
+
+  <div class="app-container">
+
+    <header class="header">
+      <a href="#" class="logo">
+        <img src="изображения/logo.png" alt="DevPoint Logo">
+      </a>
+      <div class="header-right">
+        <nav class="nav">
+          <a href="#" class="nav-link">Новости</a>
+          <a href="#" class="nav-link">Статьи</a>
+          <a href="about.html" target="_blank" class="nav-link">О нас</a>
+        </nav>
+        <div class="header-actions">
+          <a href="https://mail.google.com/mail/?view=cm&fs=1&to=vladyunusov444@gmail.com"
+             target="_blank" class="contact-link" title="Написать нам">✉️</a>
+          <button type="button" class="btn-auth login">Вход</button>
+          <button type="button" class="btn-auth register">Регистрация</button>
+        </div>
+      </div>
+    </header>
+
+    <aside class="sidebar">
+      <h3 class="sidebar-title">Разделы</h3>
+      <ul class="sidebar-menu">
+        <li><a href="#" class="active">Главная</a></li>
+        <li><a href="#">Технологии</a></li>
+        <li><a href="#">Игры</a></li>
+        <li><a href="#">Наука и космос</a></li>
+        <li><a href="#">Оффтоп</a></li>
+      </ul>
+
+    </aside>
+
+    <main class="main-content">
+      <div class="main-header">
+        <h2>Последние новости</h2>
+        <a href="#" class="btn-view-all">Смотреть все</a>
+      </div>
+
+      <div class="news-grid">
+
+        <article class="news-card">
+          <div class="news-image">
+            <img src="изображения/news-1.jpg" alt="Квантовые вычисления">
+            <span class="category-badge">Технологии</span>
+          </div>
+          <div class="news-content">
+            <div class="news-meta">
+              <span>12 ноября 2026</span> • <span>Автор: Admin</span>
+            </div>
+            <h3>Прорыв в квантовых вычислениях: что это значит для нас?</h3>
+            <p>Учёные совершили прорыв, который может изменить всё. Разбираем детали в нашей статье.</p>
+            <a href="#" class="read-more">Читать далее →</a>
+          </div>
+        </article>
+
+        <article class="news-card">
+          <div class="news-image">
+            <img src="изображения/news-2.jpg" alt="GTA VI">
+            <span class="category-badge">Игры</span>
+          </div>
+          <div class="news-content">
+            <div class="news-meta">
+              <span>11 ноября 2026</span> • <span>Автор: GamerX</span>
+            </div>
+            <h3>Анонс GTA VI: когда ждать релиза и на чём играть?</h3>
+            <p>Слухи подтвердились. Разбираем трейлер по кадрам и обсуждаем системные требования.</p>
+            <a href="#" class="read-more">Читать далее →</a>
+          </div>
+        </article>
+
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-brand">
+          <img src="изображения/logo.png" alt="DevPoint Logo" class="footer-logo">
+          <p>Твой ежедневный источник IT-новостей и обсуждений. Присоединяйся к сообществу!</p>
+        </div>
+
+        <div class="footer-links">
+          <div class="footer-column">
+            <h4>О проекте</h4>
+            <a href="about.html" target="_blank">О нас</a>
+            <a href="#">Правила форума</a>
+          </div>
+          <div class="footer-column">
+            <h4>Аккаунт</h4>
+            <a href="#">Вход</a>
+            <a href="#">Регистрация</a>
+          </div>
+          <div class="footer-column">
+            <h4>Контакты</h4>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=vladyunusov444@gmail.com"
+               target="_blank">vladyunusov444@gmail.com</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2024 DevPoint. Все права защищены.</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <div id="authModal" class="modal-overlay">
+    <div class="modal-content">
+      <span class="close-btn">&times;</span>
+      <h2 id="modalTitle">Вход</h2>
+      <form id="authForm">
+        <div class="input-group">
+          <label>Email</label>
+          <input type="email" placeholder="Введите ваш email" required>
+        </div>
+        <div class="input-group">
+          <label>Пароль</label>
+          <input type="password" placeholder="Введите пароль" required>
+        </div>
+        <button type="submit" class="btn-submit">Войти</button>
+      </form>
+      <p class="modal-switch">
+        Нет аккаунта? <a href="#">Зарегистрироваться</a>
+      </p>
+    </div>
+  </div>
+
+</body>
+</html>
